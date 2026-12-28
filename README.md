@@ -32,6 +32,13 @@ Há também cenários de 2, 5, 10, 20 e 30 anos (linhas 23 a 27).
 Origem: DIO
 
 ## O que mudei em relação à ferramenta do Expert
-Adicionei um novo banner e alterei as cores.
+Adicionei um novo banner e alterei as cores
 
 *Projeto de estudo. Não é recomendação de investimento.*
+## Demonstração
+
+### Perfil Conservador
+<img width="1920" height="1080" alt="conservador png" src="https://github.com/user-attachments/assets/f3b453b3-2d1b-4bd4-a5cb-ce5c5385e13c" />
+
+### Perfil Agressivo
+<img width="1920" height="1080" alt="agressivo png" src="https://github.com/user-attachments/assets/ef601d3c-9584-49a6-9d93-aac4b8eacc8d" />
